@@ -1,0 +1,240 @@
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* พื้นหลัง */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #d9efff, #8fc8ff);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* กล่องหลัก */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 64, 128, 0.2);
+}
+
+/* หัวข้อ */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #555;
+}
+
+/* ส่วนกรอกข้อมูล */
+.form-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.input-group input,
+.input-group select {
+    padding: 12px;
+    border: 2px solid #90caf9;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: #1565c0;
+    box-shadow: 0 0 8px rgba(21, 101, 192, 0.3);
+}
+
+/* ปุ่ม */
+.button-group {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+.button-group button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+/* เพิ่มรายวิชา */
+#addBtn {
+    background: #2196f3;
+}
+
+#addBtn:hover {
+    background: #1976d2;
+}
+
+/* ล้างทั้งหมด */
+#clearBtn {
+    background: #ef5350;
+}
+
+#clearBtn:hover {
+    background: #d32f2f;
+}
+
+/* ตาราง */
+.table-section {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+thead {
+    background: #1565c0;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background: #f5faff;
+}
+
+tbody tr:hover {
+    background: #e3f2fd;
+}
+
+/* ปุ่มลบในตาราง */
+.delete-btn {
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c62828;
+}
+
+/* ส่วนผลลัพธ์ */
+.result-section {
+    text-align: center;
+}
+
+/* ปุ่มคำนวณ */
+.calculate-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #0d47a1;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.calculate-btn:hover {
+    background: #08306b;
+}
+
+/* กล่องผลลัพธ์ */
+.result-card {
+    margin-top: 25px;
+    background: linear-gradient(135deg, #2196f3, #0d47a1);
+    color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(13, 71, 161, 0.25);
+}
+
+.result-card h2 {
+    margin-bottom: 15px;
+}
+
+.result-card p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.result-card h3 {
+    margin-top: 20px;
+    font-size: 32px;
+}
+
+#gpaResult {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ffeb3b;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .result-card h3 {
+        font-size: 26px;
+    }
+
+    #gpaResult {
+        font-size: 36px;
+    }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เครื่องคำนวณเกรดเฉลี่ย (GPA Calculator)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎓 เครื่องคำนวณเกรดเฉลี่ย (GPA)</h1>
+            <p>กรอกรายวิชา หน่วยกิต และเกรด เพื่อคำนวณเกรดเฉลี่ยของภาคการศึกษา</p>
+        </header>
+
+        <section class="form-section">
+
+            <div class="input-group">
+                <label for="subject">รายวิชา</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="เช่น การเขียนโปรแกรม"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="credit">หน่วยกิต</label>
+                <select id="credit">
+                    <option value="1">1 หน่วยกิต</option>
+                    <option value="2">2 หน่วยกิต</option>
+                    <option value="3" selected>3 หน่วยกิต</option>
+                    <option value="4">4 หน่วยกิต</option>
+                    <option value="5">5 หน่วยกิต</option>
+                    <option value="6">6 หน่วยกิต</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="grade">เกรด</label>
+                <select id="grade">
+                    <option value="4">A</option>
+                    <option value="3.5">B+</option>
+                    <option value="3">B</option>
+                    <option value="2.5">C+</option>
+                    <option value="2">C</option>
+                    <option value="1.5">D+</option>
+                    <option value="1">D</option>
+                    <option value="0">F</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button id="addBtn">➕ เพิ่มรายวิชา</button>
+                <button id="clearBtn">🗑️ ล้างทั้งหมด</button>
+            </div>
+
+        </section>
+
+        <section class="table-section">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ลำดับ</th>
+                        <th>รายวิชา</th>
+                        <th>หน่วยกิต</th>
+                        <th>เกรด</th>
+                        <th>จัดการ</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tableBody">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section class="result-section">
+
+            <button id="calculateBtn" class="calculate-btn">
+                📊 คำนวณ GPA
+            </button>
+
+            <div id="resultCard" class="result-card">
+
+                <h2>ผลการคำนวณ</h2>
+
+                <p>จำนวนรายวิชา : <span id="totalSubjects">0</span></p>
+
+                <p>หน่วยกิตรวม : <span id="totalCredits">0</span></p>
+
+                <h3>
+                    GPA :
+                    <span id="gpaResult">0.00</span>
+                </h3>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
