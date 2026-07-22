@@ -44,18 +44,15 @@
             </div>
 
             <div class="input-group">
-                <label for="grade">เกรด</label>
-                <select id="grade">
-                    <option value="4">A</option>
-                    <option value="3.5">B+</option>
-                    <option value="3">B</option>
-                    <option value="2.5">C+</option>
-                    <option value="2">C</option>
-                    <option value="1.5">D+</option>
-                    <option value="1">D</option>
-                    <option value="0">F</option>
-                </select>
-            </div>
+                <label for="score">คะแนน</label>
+                <input
+                    type="number"
+                    id="score"
+                    min="0"
+                    max="100"
+                    placeholder="กรอกคะแนน 0 - 100"
+                >
+            </div>  
 
             <div class="button-group">
                 <button id="addBtn">➕ เพิ่มรายวิชา</button>
@@ -73,6 +70,7 @@
                         <th>ลำดับ</th>
                         <th>รายวิชา</th>
                         <th>หน่วยกิต</th>
+                        <th>คะแนน</th>
                         <th>เกรด</th>
                         <th>จัดการ</th>
                     </tr>
